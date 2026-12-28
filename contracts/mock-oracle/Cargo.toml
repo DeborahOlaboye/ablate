@@ -1,0 +1,18 @@
+[package]
+name = "mock-oracle"
+description = "Demo-only SEP-40 price oracle whose admin sets prices. Lets the Ablate demo simulate a price crash on testnet. Never use it to price real assets."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+ablate-types = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
