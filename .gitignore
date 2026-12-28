@@ -1,0 +1,8 @@
+.DS_Store
+
+# Rust
+contracts/target/
+**/test_snapshots/
+
+# Deploy script progress (salts and step markers, regenerated per deployment)
+contracts/deployments/*.state
