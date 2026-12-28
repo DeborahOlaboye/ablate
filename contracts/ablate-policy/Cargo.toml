@@ -1,0 +1,19 @@
+[package]
+name = "ablate-policy"
+description = "OpenZeppelin smart-account policy that lets a Blend position be rescued only by the Ablate guard, only with repay or supply-collateral requests."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+stellar-accounts = { workspace = true }
+ablate-types = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
