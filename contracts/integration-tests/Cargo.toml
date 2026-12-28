@@ -1,0 +1,19 @@
+[package]
+name = "integration-tests"
+description = "End-to-end tests: real Blend v2 pool and OpenZeppelin smart-account WASMs with the Ablate guard and policy."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+ablate-types = { workspace = true }
+ablate-policy = { path = "../ablate-policy" }
+ablate-guard = { path = "../ablate-guard" }
+mock-oracle = { path = "../mock-oracle" }
+ed25519-dalek = "2.1.1"

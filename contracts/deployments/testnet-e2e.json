@@ -1,0 +1,18 @@
+{
+  "ranAt": "2026-12-20T13:58:00.000Z",
+  "network": "testnet",
+  "account": "CDEKUHA6YWRNLXCA6IRR23N5EO3ZP7B3MY2RV2LW5535AFMIE2DPIBB3",
+  "contextRuleId": 1,
+  "healthBefore": "1.140",
+  "healthAfter": "1.400",
+  "repaid": "139.29",
+  "transactions": {
+    "deployAccount": "https://stellar.expert/explorer/testnet/tx/db32b2486e508dbd8cab068b84b01013c439e33c1f5649fcbb6d56f563bd6ec1",
+    "fundAccount": "https://stellar.expert/explorer/testnet/tx/ce077fae5554ee6eb7040a7222012e75f2946aca49ee53cea76450c71319b6c1",
+    "borrow": "https://stellar.expert/explorer/testnet/tx/5eff776d680b75e7faf8d7fb877aa5dd0e5ae55c25122be8bc0662d06166a3ed",
+    "installRule": "https://stellar.expert/explorer/testnet/tx/f96082cf95a2e6bcf942ac5abb50b2b0da1be8ae03e990315d7c851fb9a36f8d",
+    "approveBudget": "https://stellar.expert/explorer/testnet/tx/687ac64636ab839f3b7fa21b75786d4683bfa0a8c33dd4dad4fd52349aa2f63c",
+    "priceDrop": "https://stellar.expert/explorer/testnet/tx/bbfa68f4e59d3f8ec632f5ed51f53140bcbe69f2ee56dfcae4de2543df603b12",
+    "rescue": "https://stellar.expert/explorer/testnet/tx/10bde0a171733e129f34072e79ec56578f47d902c84cd97875305ff55a49037c"
+  }
+}
